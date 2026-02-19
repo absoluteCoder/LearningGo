@@ -3,6 +3,7 @@ package main
 import (
 	"errors"
 	"fmt"
+	"go_quick_guide/cmd/tutorial_1/ds"
 	"unicode/utf8"
 )
 
@@ -34,6 +35,7 @@ func main() {
 
 	functions()
 	switchCases()
+	ds.Arrays()
 }
 
 func switchCases() {
